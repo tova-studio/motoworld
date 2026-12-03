@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-12-03T21:16:23.151Z",
+  "slug": "motoworld",
+  "name": "motoworld",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Mechanics & car repair",
+    "niche": "mechanics & car repair",
+    "group": "Retail & automotive"
+  },
+  "contact": {
+    "phone": "+6433667332",
+    "email": "workshop@motoworld.co.nz",
+    "address": "9/11 Waller Terrace, Christchurch",
+    "hours": [
+      "MONDAY - FRIDAy: 8:00 AM - 5:00 PM"
+    ]
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/1248617638486785",
+    "x": "http://www.twitter.com/wix"
+  },
+  "about": {
+    "overview": "Motoworld Automotive is located in the 4 avenues of the center city at 9-11 Waller Terrace, Christchurch. We specialize in Car Mechanichal work of domestic and imported cars.",
+    "tagline": "HOME | motoworld",
+    "services": [
+      "I am your mechanic...",
+      "Our Services"
+    ]
+  },
+  "before": {
+    "url": "http://www.motoworld.co.nz/",
+    "domain": "motoworld.co.nz",
+    "finalUrl": "https://www.motoworld.co.nz/",
+    "title": "HOME | motoworld",
+    "pages": 4,
+    "score": 47,
+    "assessedAt": "2026-12-03T09:08:09.312Z",
+    "issues": [
+      {
+        "id": "no-contact-path",
+        "title": "No easy way to get in touch",
+        "evidence": "No tap-to-call link and no enquiry form on the homepage."
+      },
+      {
+        "id": "stale-copyright",
+        "title": "Looks out of date",
+        "evidence": "Footer copyright reads 2023, 3 years ago."
+      },
+      {
+        "id": "no-meta-desc",
+        "title": "No search description",
+        "evidence": "No meta description, so Google chooses random page text for search results."
+      },
+      {
+        "id": "img-alt",
+        "title": "Images missing descriptions",
+        "evidence": "7 of 11 images have no alt text (accessibility and SEO)."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/motoworld/",
+    "repoUrl": "https://github.com/tova-studio/motoworld",
+    "generator": "claude",
+    "accent": "#116dff",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-12-03T21:16:23.151Z"
+  }
+}
